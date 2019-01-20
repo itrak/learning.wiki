@@ -28,10 +28,10 @@ stage -> local repository
 1. git checkout -- [ファイル名]  
 --を指定するとcommitを取り消し、working treeのファイルを最新のコミット状態に戻す。
 
-1. git diff  
-stage <-> local repository  
+1. git diff    
 working tree <-> stage  
 git diff --cached  
+stage <-> local repository  
 
 1. git status  
 
